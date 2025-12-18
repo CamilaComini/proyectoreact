@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { getProducts } from "../data/products";
@@ -29,6 +30,13 @@ function ItemListContainer() {
         </div>
       ))}
     </div>
+=======
+function ItemListContainer({ greeting }) {
+  return (
+    <h2 style={{ padding: "20px" }}>
+      {greeting}
+    </h2>
+>>>>>>> 4231852ffa66e601526fec44df481a8dd595213e
   );
 }
 
